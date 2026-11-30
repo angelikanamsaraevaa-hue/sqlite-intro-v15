@@ -1,3 +1,4 @@
+#ДР 15 ВАРИАНТ
 import sqlite3
 from pathlib import Path
 folder = Path(__file__).resolve().parent
